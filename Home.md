@@ -8,4 +8,4 @@ Here is list of custom branches patches:
 | ------ | ------- | ----------- |
 | [boot-rom-registers](https://github.com/hpaluch-pil/karo-tx-uboot/tree/boot-rom-registers) | [ cmp to `karo-tk71-2012.04` ](https://github.com/hpaluch-pil/karo-tx-uboot/compare/karo-tk71-2012.04...hpaluch-pil:boot-rom-registers) | Dump Boot ROM Routine and Error Code Register 0x100D0 on startup |
 | [pil-tk71-2012.04-ecc-soft](https://github.com/hpaluch-pil/karo-tx-uboot/tree/pil-tk71-2012.04-ecc-soft) | [ cmp to `karo-tk71-2012.04` ](https://github.com/hpaluch-pil/karo-tx-uboot/compare/karo-tk71-2012.04...hpaluch-pil:pil-tk71-2012.04-ecc-soft) | U-Boot 2012.04 branch which uses legacy ECC_SOFT (as it used to be) |
-
+| [pil-tk71-2012.04-ecc-soft-bch](https://github.com/hpaluch-pil/karo-tx-uboot/tree/pil-tk71-2012.04-ecc-soft-bch) | [ cmp to `karo-tk71-2012.04` ](https://github.com/hpaluch-pil/karo-tx-uboot/compare/karo-tk71-2012.04...hpaluch-pil:pil-tk71-2012.04-ecc-soft-bch) | latest Karo U-Boot 2012.04 which now ECC_SOFT_BCH (requires reformatting all FLASH data!!!!) |
