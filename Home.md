@@ -10,3 +10,7 @@ Here is list of custom branches patches:
 | [pil-tk71-2012.04-ecc-soft](https://github.com/hpaluch-pil/karo-tx-uboot/tree/pil-tk71-2012.04-ecc-soft) | [ cmp to `karo-tk71-2012.04` ](https://github.com/hpaluch-pil/karo-tx-uboot/compare/karo-tk71-2012.04...hpaluch-pil:pil-tk71-2012.04-ecc-soft) | U-Boot 2012.04 branch which uses legacy ECC_SOFT (as it used to be) |
 | [pil-tk71-2012.04-ecc-soft-bch](https://github.com/hpaluch-pil/karo-tx-uboot/tree/pil-tk71-2012.04-ecc-soft-bch) | [ cmp to `karo-tk71-2012.04` ](https://github.com/hpaluch-pil/karo-tx-uboot/compare/karo-tk71-2012.04...hpaluch-pil:pil-tk71-2012.04-ecc-soft-bch) | latest Karo U-Boot 2012.04 which now ECC_SOFT_BCH (requires reformatting all FLASH data!!!!) |
 | [pil-tk71-2012.04-ecc-soft-rs-wronly](https://github.com/hpaluch-pil/karo-tx-uboot/tree/pil-tk71-2012.04-ecc-soft-rs-wronly) | [ cmp to `karo-tk71-2012.04` ](https://github.com/hpaluch-pil/karo-tx-uboot/compare/karo-tk71-2012.04...hpaluch-pil:pil-tk71-2012.04-ecc-soft-rs-wronly) | limited ECC-RS write-only version to flash just another U-Boot into NAND - as required by bootROM |
+
+# Noteworthy commits:
+
+* [Inject U_BOOT_VERSION to environment](https://github.com/hpaluch-pil/karo-tx-uboot/commit/f397c76eb2c8ef846d7c931ebdb1f7911fe90e7d)
