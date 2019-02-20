@@ -13,4 +13,4 @@ Here is list of custom branches patches:
 
 # Noteworthy commits:
 
-* [Inject U_BOOT_VERSION to environment](https://github.com/karo-electronics/karo-tx-uboot/compare/d96061e4ef99c32cffc2ea15a40ae932bc53ea35...324225384bd06c904d67256ddc5f4b369b0fa8ca)
+* [Inject U_BOOT_VERSION to environment](https://github.com/hpaluch-pil/karo-tx-uboot/compare/d96061e4ef99c32cffc2ea15a40ae932bc53ea35...324225384bd06c904d67256ddc5f4b369b0fa8ca)
