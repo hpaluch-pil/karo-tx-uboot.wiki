@@ -13,5 +13,9 @@ Here is list of custom branches patches:
 
 # Noteworthy commits:
 
-* [Inject U-Boot version into environment](https://github.com/hpaluch-pil/karo-tx-uboot/compare/d96061e4ef99c32cffc2ea15a40ae932bc53ea35...262e563f2fabd3a0ed2a8222c848b2ab43f6c4ec)
-* [New 'nand read.noecc' command and basic ECC stats](https://github.com/hpaluch-pil/karo-tx-uboot/compare/77a6ad4130faa62f411988c966dda78427187472...d96061e4ef99c32cffc2ea15a40ae932bc53ea35)
+* [Inject U-Boot version into environment](https://github.com/hpaluch-pil/karo-tx-uboot/compare/d96061e4ef99c32cffc2ea15a40ae932bc53ea35...262e563f2fabd3a0ed2a8222c848b2ab43f6c4ec) - this is handy when `u-boot`
+  NAND partition uses different ECC type (only ECC-RS supported by Marvell bootROM/2KB pages) than other partitions
+* [New 'nand read.noecc' command and basic ECC stats](https://github.com/hpaluch-pil/karo-tx-uboot/compare/77a6ad4130faa62f411988c966dda78427187472...d96061e4ef99c32cffc2ea15a40ae932bc53ea35) - good to know
+  how many ECC errors there are and also easy extraction uncorrected
+  data (`raw` command is useless for byte-by-byte comparison with original file because it combines
+  data + oob together in single file)
